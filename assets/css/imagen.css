@@ -1,0 +1,12 @@
+#imagen{
+    width: 500px;
+    border-radius: 0.5rem;
+}
+
+#imagen:hover{
+    cursor: pointer;
+}
+
+img{
+    border-radius: 0.5rem;
+}

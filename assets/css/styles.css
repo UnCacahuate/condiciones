@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    height: 100vh;
+    gap: 4rem;
+}
+
+.encabezado{
+    display: flex;
+    background-color: rgb(246, 213, 185);
+    width: 50%;
+    height: 10%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5rem;
+}
+
+.texto-enca{
+    font-size: 1.8rem;
+    width: 90%;
+    text-align: center;
+    color: rgb(99, 7, 7);
+    text-transform: uppercase;
+    font-weight: 900;
+}
+.cuerpo{
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(246, 213, 185);
+    width: 20%;
+    height: 400px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    gap: 2rem;
+    box-shadow: 4px 4px 5px rgba(91, 0, 0, 0.2);
+    text-decoration: none;
+    color: rgb(162, 114, 77);
+    font-size: 1.5rem;
+}
+
+
+.box:hover{
+    cursor: pointer;
+}
+
+.box:active{
+    background-color: rgb(249, 235, 210);
+}
+
+.img-box{
+    width: 80%;
+    height: auto;
+}
+
+img{
+    width: 100%;
+}
+
+.back-button{
+    display: flex;
+    background-color: rgb(246, 213, 185);
+    width: 200px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    box-shadow: 4px 4px 5px rgba(91, 0, 0, 0.2);
+}
+
+.back-button:hover{
+    cursor: pointer;
+}
+
+.back-button:active{
+    background-color: rgb(249, 235, 210);
+}
