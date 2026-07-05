@@ -1,4 +1,5 @@
 # 🧩 Condicionales — Práctica de JavaScript
+https://uncacahuate.github.io/condiciones/
 
 🧠 Práctica de **condicionales, eventos y DOM** en JavaScript vanilla (sin frameworks). Un `index.html` con 3 tarjetas que llevan a otras tantas vistas:
 
